@@ -1,0 +1,6 @@
+[user]
+	name = Rafa Ulyanov
+	email = rafaulyanov16@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
